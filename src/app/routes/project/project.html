@@ -49,11 +49,11 @@
       </div>
 
       @if (metrics(); as m) {
-        <div class="print-keep shrink-0 grid grid-cols-4 gap-2">
+        <div class="print-keep shrink-0 grid grid-cols-3 gap-2">
           <app-stat-card label="Beteiligte" [value]="int(m.participants)" [accent]="projectColor" />
           <app-stat-card label="Kooperationen" [value]="int(m.cooperations)" [accent]="projectColor" />
           <app-stat-card label="Technologiefelder" [value]="int(technologyFields().length)" [accent]="projectColor" />
-          <app-stat-card label="Gemeinsame Folgeprojekte" [value]="int(recurring().length)" [accent]="projectColor" />
+          <!-- <app-stat-card label="Gemeinsame Folgeprojekte" [value]="int(recurring().length)" [accent]="projectColor" /> -->
         </div>
       }
 
@@ -153,7 +153,7 @@
             }
           </app-section>
 
-          <app-section class="print-keep" title="Dieses Konsortium arbeitet auch hier" aside="gemeinsame Partner">
+          <!-- <app-section class="print-keep" title="Dieses Konsortium arbeitet auch hier" aside="gemeinsame Partner">
             @for (row of recurring(); track row._id) {
               <button type="button" (click)="openProject(row)" class="flex items-center gap-2 h-5 text-left cursor-pointer hover:underline">
                 <p class="flex-1 min-w-0 text-xs truncate">{{ shortLabel(row) }}</p>
@@ -163,7 +163,7 @@
             } @empty {
               <p class="text-xs text-gray-400">Keine weiteren Projekte mit mindestens zwei derselben Organisationen.</p>
             }
-          </app-section>
+          </app-section> -->
 
           @if (keywords().length) {
             <app-section class="print-keep" title="Schlagworte" layout="wrap">
